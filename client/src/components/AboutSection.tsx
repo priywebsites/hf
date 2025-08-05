@@ -1,5 +1,6 @@
 import { motion } from "framer-motion";
 import { useScrollReveal } from "@/hooks/use-scroll-reveal";
+import aboutImage from "@assets/about-section-image.jpeg";
 
 export default function AboutSection() {
   const [ref, isVisible] = useScrollReveal();
@@ -117,8 +118,8 @@ export default function AboutSection() {
               transition={{ type: "spring", stiffness: 300, damping: 10 }}
             >
               <motion.img
-                src="https://images.unsplash.com/photo-1503951914875-452162b0f3f1?ixlib=rb-4.0.3&auto=format&fit=crop&w=800&h=600"
-                alt="Professional barbershop interior"
+                src={aboutImage}
+                alt="House of Fades Barbershop Interior"
                 className="rounded-2xl shadow-2xl w-full animate-ultra-glow"
                 whileHover={{ 
                   scale: 1.08,

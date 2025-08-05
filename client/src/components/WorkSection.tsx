@@ -95,17 +95,12 @@ export default function WorkSection() {
               <motion.img
                 src={image.src}
                 alt={image.alt}
-                className="rounded-2xl shadow-2xl w-full h-80 object-cover animate-ultra-glow animate-quantum-pulse"
+                className="rounded-2xl shadow-2xl w-full h-80 object-cover animate-ultra-glow"
                 whileHover={{ 
-                  scale: [1, 1.12, 1.08, 1.15], 
-                  filter: [
-                    "grayscale(50%) brightness(0.8)",
-                    "grayscale(0%) brightness(1.2) saturate(1.5) hue-rotate(10deg)",
-                    "grayscale(0%) brightness(1.3) saturate(1.8) hue-rotate(-5deg)",
-                    "grayscale(0%) brightness(1.4) saturate(2) hue-rotate(15deg)"
-                  ],
-                  rotateZ: [0, 5, -3, 8, -2, 0],
-                  borderRadius: ["16px", "25px", "12px", "30px", "16px"]
+                  scale: 1.12, 
+                  filter: "grayscale(0%) brightness(1.2)",
+                  rotateZ: 5,
+                  borderRadius: "20px"
                 }}
                 transition={{ 
                   duration: 1.2, 
