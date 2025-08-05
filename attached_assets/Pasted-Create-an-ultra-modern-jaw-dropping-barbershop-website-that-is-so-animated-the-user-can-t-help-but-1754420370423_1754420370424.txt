@@ -1,0 +1,110 @@
+Create an ultra-modern, jaw-dropping barbershop website that is so animated, the user can't help but be impressed. We need a visually stunning, premium-quality design that will make the barbershop owner buy it on the spot. Every element of this website should be brimming with smooth, high-quality animations. Don’t hold back—animations should feel seamless, fluid, and dynamic, creating a feeling of interactivity and energy throughout the entire website.
+
+Key Sections to Include:
+
+About
+
+Animated text that fades and slides in from the sides.
+
+Hover effects on images that make them zoom in/out, adding depth and interaction.
+
+Use a soft parallax effect when scrolling to make the content move independently from the background.
+
+Services
+.
+
+Smooth sliding transitions as users scroll down to this section.
+
+Add subtle bouncing or shaking effects when hovering over specific service icons to add more engagement.
+
+Our Work
+
+Display the four attached images in a grid or stack.
+
+Each image should have a cool zoom-in effect with a slight fade-in as they come into view.
+
+Add a slight hover animation to the images (e.g., "lift" effect) to create depth.
+
+No sliders; just smooth transitions as images load into view.
+
+Reviews
+
+Each review should smoothly fade into view as you scroll down.
+
+Add a "typewriter" animation for the review text, where each word types itself out as you scroll over it.
+
+Reviews should have subtle floating or parallax animations, giving the impression that they’re "hovering" or gently drifting.
+
+Find Us
+
+Add an interactive Google Maps embed where the map zooms in with a smooth transition when clicked.
+
+Use a floating marker animation to pin the location of the shop in a sleek and modern way.
+
+When hovering over the location, a “pulse” animation should occur, signaling that it’s an interactive element.
+
+Footer
+
+The footer should have a smooth "fade-in" animation as the user reaches the bottom of the page.
+
+Include subtle hover animations for the social media icons (e.g., icons change color or grow in size when hovered over).
+
+Additional Features:
+
+Hours of Operation:
+
+Add an animated clock icon that updates every second to show real-time.
+
+The icon should smoothly change its “Open/Closed” state depending on the current time of day.
+
+The text should animate into view with a smooth fade when the user scrolls to this section.
+
+Book Now Buttons:
+
+Each “Book Now” button should have an engaging hover animation, like a slight scale-up effect with a color shift to create an eye-catching effect.
+
+When clicked, the button should smoothly morph into the phone icon, which redirects the user to call the barbershop.
+
+The buttons should have a soft "bounce" animation when the page loads, drawing attention to them.
+
+Nav Bar:
+
+The nav bar should have a sleek, glass-like appearance with a smooth gloss effect.
+
+When the user hovers over a link, the link text should subtly underline with an animated transition, and the background should shift colors in a smooth, flowing gradient.
+
+Add a smooth slide-down transition to the nav bar when it’s toggled on smaller screens.
+
+Buttons:
+
+All buttons should have rounded edges with smooth hover animations, like a gentle "pop" effect when the user hovers over them.
+
+Add a slight ripple effect when clicked.
+
+Backgrounds:
+
+Use gradient backgrounds in every section. The gradients should not be static but should shift subtly when the user scrolls (like a soft, smooth animation).
+
+On certain sections, use a parallax scrolling effect where the background moves at a different speed than the foreground elements to give depth.
+
+Design Aesthetic:
+
+Animation:
+
+Utilize a variety of advanced CSS animations (e.g., keyframes, hover effects, fade-ins, and transitions).
+
+Add subtle motion design like "hover waves" or "trail effects" to make the user feel like they’re interacting with the website in a lively way.
+
+Use micro-animations for small actions, like a small scale or fade transition when icons are clicked.
+
+Color Scheme:
+
+Stick to the black, white, and gray colors but experiment with gradients (e.g., from dark charcoal to light gray, or black to white), ensuring that the site looks polished but also has dynamic movement.
+
+Ensure all the animations are consistent with the modern aesthetic—nothing too flashy, but sleek and elegant.
+
+Overall Look:
+
+Aim for a futuristic and premium look that feels like a luxury brand experience. Every section, button, and image should have its own unique, eye-catching animations.
+
+The design should feel like it’s constantly moving and interacting with the user in a sophisticated way, making them feel immersed in a premium experience.
