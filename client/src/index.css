@@ -272,6 +272,86 @@
   }
 }
 
+@keyframes ultra-glow {
+  0%, 100% { 
+    box-shadow: 
+      0 0 10px rgba(255, 255, 255, 0.1),
+      0 0 20px rgba(255, 255, 255, 0.05),
+      0 0 30px rgba(255, 255, 255, 0.02);
+  }
+  50% { 
+    box-shadow: 
+      0 0 20px rgba(255, 255, 255, 0.2),
+      0 0 40px rgba(255, 255, 255, 0.1),
+      0 0 60px rgba(255, 255, 255, 0.05);
+  }
+}
+
+@keyframes mega-rotate-3d {
+  0% { transform: rotateX(0deg) rotateY(0deg) rotateZ(0deg); }
+  25% { transform: rotateX(5deg) rotateY(10deg) rotateZ(2deg); }
+  50% { transform: rotateX(0deg) rotateY(20deg) rotateZ(0deg); }
+  75% { transform: rotateX(-5deg) rotateY(10deg) rotateZ(-2deg); }
+  100% { transform: rotateX(0deg) rotateY(0deg) rotateZ(0deg); }
+}
+
+@keyframes quantum-pulse {
+  0%, 100% { 
+    transform: scale(1) rotate(0deg);
+    filter: hue-rotate(0deg) brightness(1) saturate(1);
+  }
+  25% { 
+    transform: scale(1.02) rotate(1deg);
+    filter: hue-rotate(90deg) brightness(1.1) saturate(1.2);
+  }
+  50% { 
+    transform: scale(1.05) rotate(0deg);
+    filter: hue-rotate(180deg) brightness(1.2) saturate(1.5);
+  }
+  75% { 
+    transform: scale(1.02) rotate(-1deg);
+    filter: hue-rotate(270deg) brightness(1.1) saturate(1.2);
+  }
+}
+
+@keyframes matrix-glitch {
+  0%, 100% { 
+    transform: translate(0, 0) skew(0deg);
+    filter: contrast(1) brightness(1);
+  }
+  10% { 
+    transform: translate(-2px, 1px) skew(0.5deg);
+    filter: contrast(1.2) brightness(1.1);
+  }
+  20% { 
+    transform: translate(2px, -1px) skew(-0.5deg);
+    filter: contrast(0.8) brightness(0.9);
+  }
+  30% { 
+    transform: translate(-1px, 2px) skew(0.2deg);
+    filter: contrast(1.5) brightness(1.2);
+  }
+  40% { 
+    transform: translate(1px, -2px) skew(-0.2deg);
+    filter: contrast(1) brightness(1);
+  }
+}
+
+@keyframes hyper-zoom {
+  0% { 
+    transform: scale(1) perspective(1000px) rotateX(0deg);
+    filter: blur(0px);
+  }
+  50% { 
+    transform: scale(1.1) perspective(800px) rotateX(5deg);
+    filter: blur(0.5px);
+  }
+  100% { 
+    transform: scale(1) perspective(1000px) rotateX(0deg);
+    filter: blur(0px);
+  }
+}
+
 @keyframes holographicShine {
   0% {
     background: linear-gradient(45deg, transparent 0%, rgba(255,255,255,0.1) 45%, rgba(255,255,255,0.3) 50%, rgba(255,255,255,0.1) 55%, transparent 100%);
@@ -492,6 +572,22 @@
   animation: advancedTypewriter 4s steps(50, end);
   overflow: hidden;
   white-space: nowrap;
+}
+
+.animate-mega-rotate-3d {
+  animation: mega-rotate-3d 8s ease-in-out infinite;
+}
+
+.animate-quantum-pulse {
+  animation: quantum-pulse 4s ease-in-out infinite;
+}
+
+.animate-matrix-glitch {
+  animation: matrix-glitch 6s ease-in-out infinite;
+}
+
+.animate-hyper-zoom {
+  animation: hyper-zoom 5s ease-in-out infinite;
 }
 
 .animate-bounce-luxury {

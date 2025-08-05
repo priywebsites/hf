@@ -4,6 +4,58 @@ import { useScrollReveal } from "@/hooks/use-scroll-reveal";
 
 export default function ContactSection() {
   const [ref, isVisible] = useScrollReveal();
+  
+  // Get current status based on Michigan Eastern Time
+  const getCurrentStatus = () => {
+    const now = new Date();
+    const michiganTime = new Date(now.toLocaleString("en-US", {timeZone: "America/Detroit"}));
+    const day = michiganTime.getDay(); // 0 = Sunday, 1 = Monday, etc.
+    const hours = michiganTime.getHours();
+    const minutes = michiganTime.getMinutes();
+    const currentTime = hours + minutes / 60;
+    
+    // Monday = 1 (Closed)
+    if (day === 1) {
+      return { isOpen: false, message: "Closed - Monday" };
+    }
+    
+    // Tuesday-Thursday = 2,3,4 (10 AM - 7 PM)
+    if (day >= 2 && day <= 4) {
+      if (currentTime >= 10 && currentTime < 19) {
+        return { isOpen: true, message: "Open until 7 PM" };
+      } else if (currentTime < 10) {
+        return { isOpen: false, message: "Closed - Opens at 10 AM" };
+      } else {
+        return { isOpen: false, message: "Closed - Opens tomorrow at 10 AM" };
+      }
+    }
+    
+    // Friday-Saturday = 5,6 (9 AM - 7 PM)
+    if (day === 5 || day === 6) {
+      if (currentTime >= 9 && currentTime < 19) {
+        return { isOpen: true, message: "Open until 7 PM" };
+      } else if (currentTime < 9) {
+        return { isOpen: false, message: "Closed - Opens at 9 AM" };
+      } else {
+        return { isOpen: false, message: "Closed - Opens tomorrow at 9 AM" };
+      }
+    }
+    
+    // Sunday = 0 (10 AM - 2 PM)
+    if (day === 0) {
+      if (currentTime >= 10 && currentTime < 14) {
+        return { isOpen: true, message: "Open until 2 PM" };
+      } else if (currentTime < 10) {
+        return { isOpen: false, message: "Closed - Opens at 10 AM" };
+      } else {
+        return { isOpen: false, message: "Closed - Opens Tuesday at 10 AM" };
+      }
+    }
+    
+    return { isOpen: false, message: "Closed" };
+  };
+  
+  const status = getCurrentStatus();
 
   const handleBookAppointment = () => {
     window.location.href = "tel:+13132542281";
@@ -93,7 +145,49 @@ export default function ContactSection() {
               whileHover={{ scale: 1.02 }}
               transition={{ type: "spring", stiffness: 300, damping: 10 }}
             >
-              <h3 className="text-2xl font-bold mb-6">Hours of Operation</h3>
+              <div className="flex items-center gap-3 mb-6">
+                <h3 className="text-2xl font-bold">Hours of Operation</h3>
+                <motion.div
+                  className={`flex items-center gap-2 px-3 py-1 rounded-full text-sm font-semibold ${
+                    status.isOpen 
+                      ? 'bg-green-500/20 text-green-400 border border-green-400' 
+                      : 'bg-red-500/20 text-red-400 border border-red-400'
+                  }`}
+                  animate={{ 
+                    scale: status.isOpen ? [1, 1.05, 1] : 1,
+                    opacity: status.isOpen ? [1, 0.8, 1] : 1
+                  }}
+                  transition={{ 
+                    repeat: status.isOpen ? Infinity : 0, 
+                    duration: 2 
+                  }}
+                >
+                  <Clock size={16} />
+                  {status.isOpen ? 'OPEN' : 'CLOSED'}
+                </motion.div>
+              </div>
+              
+              <motion.div 
+                className={`mb-4 p-3 rounded-lg ${
+                  status.isOpen 
+                    ? 'bg-green-500/10 border border-green-400/30' 
+                    : 'bg-red-500/10 border border-red-400/30'
+                }`}
+                animate={{ 
+                  boxShadow: status.isOpen 
+                    ? ["0 0 0 rgba(34, 197, 94, 0)", "0 0 20px rgba(34, 197, 94, 0.3)", "0 0 0 rgba(34, 197, 94, 0)"]
+                    : "0 0 0 rgba(239, 68, 68, 0)"
+                }}
+                transition={{ 
+                  repeat: status.isOpen ? Infinity : 0, 
+                  duration: 3 
+                }}
+              >
+                <div className="text-center font-medium">
+                  {status.message}
+                </div>
+              </motion.div>
+              
               <div className="space-y-3">
                 <div className="flex justify-between">
                   <span>Monday</span>
@@ -133,37 +227,44 @@ export default function ContactSection() {
             transition={{ duration: 0.8, delay: 0.2 }}
           >
             <motion.div
-              className="bg-gray-800 rounded-2xl overflow-hidden hover-lift cursor-pointer"
-              onClick={handleMapClick}
+              className="bg-gray-800 rounded-2xl overflow-hidden hover-lift"
               whileHover={{ 
                 y: -10,
                 boxShadow: "0 20px 40px rgba(255, 255, 255, 0.1)"
               }}
               transition={{ type: "spring", stiffness: 300, damping: 10 }}
             >
-              <div className="h-96 relative bg-gradient-to-br from-gray-700 to-gray-900 flex items-center justify-center">
-                <motion.div
-                  className="text-center"
-                  whileHover={{ scale: 1.1 }}
-                  transition={{ type: "spring", stiffness: 400, damping: 10 }}
+              <div className="h-96 relative">
+                <iframe
+                  src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d2952.8537883842477!2d-83.27266008454787!3d42.2808119791885!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x883b4a18c5a5ce2b%3A0x511eed884c29a4e0!2s4005%20S%20Telegraph%20Rd%2C%20Dearborn%20Heights%2C%20MI%2048125%2C%20USA!5e0!3m2!1sen!2sus!4v1645678901234!5m2!1sen!2sus"
+                  width="100%"
+                  height="100%"
+                  style={{ border: 0, borderRadius: '16px' }}
+                  allowFullScreen={true}
+                  loading="lazy"
+                  referrerPolicy="no-referrer-when-downgrade"
+                  title="House of Fades Barbershop Location"
+                ></iframe>
+                <motion.div 
+                  className="absolute top-4 right-4 bg-black/80 backdrop-blur-sm rounded-lg px-3 py-2 text-white text-sm font-semibold border border-white/20"
+                  initial={{ opacity: 0, scale: 0.8 }}
+                  animate={{ opacity: 1, scale: 1 }}
+                  transition={{ delay: 1 }}
                 >
-                  <motion.div
-                    className="w-16 h-16 bg-white rounded-full mx-auto mb-4 flex items-center justify-center"
-                    animate={{ 
-                      scale: [1, 1.2, 1],
-                      boxShadow: [
-                        "0 0 0 0 rgba(255, 255, 255, 0.7)",
-                        "0 0 0 10px rgba(255, 255, 255, 0)",
-                        "0 0 0 0 rgba(255, 255, 255, 0)"
-                      ]
-                    }}
-                    transition={{ repeat: Infinity, duration: 3 }}
-                  >
-                    <MapPin className="text-black text-2xl" />
-                  </motion.div>
-                  <p className="text-white font-semibold">Interactive Map</p>
-                  <p className="text-gray-300 text-sm">Click to view location</p>
+                  <div className="flex items-center gap-2">
+                    <MapPin size={16} />
+                    House of Fades
+                  </div>
                 </motion.div>
+                <motion.button
+                  onClick={handleMapClick}
+                  className="absolute bottom-4 left-4 bg-white/90 hover:bg-white text-black px-4 py-2 rounded-lg font-semibold transition-all duration-300 flex items-center gap-2"
+                  whileHover={{ scale: 1.05 }}
+                  whileTap={{ scale: 0.95 }}
+                >
+                  <MapPin size={16} />
+                  Open in Google Maps
+                </motion.button>
               </div>
             </motion.div>
           </motion.div>
