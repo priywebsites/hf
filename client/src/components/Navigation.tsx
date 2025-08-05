@@ -36,11 +36,11 @@ export default function Navigation() {
         <div className="flex justify-between items-center">
           <motion.div
             className="text-2xl font-bold"
-            whileHover={{ scale: 1.05 }}
+            whileHover={{ scale: 1.05, rotateY: 5 }}
             transition={{ type: "spring", stiffness: 400, damping: 10 }}
           >
-            <span className="bg-gradient-to-r from-white to-gray-300 bg-clip-text text-transparent">
-              Elite Cuts
+            <span className="animate-text-shimmer">
+              House of Fades
             </span>
           </motion.div>
 

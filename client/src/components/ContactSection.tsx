@@ -6,12 +6,11 @@ export default function ContactSection() {
   const [ref, isVisible] = useScrollReveal();
 
   const handleBookAppointment = () => {
-    window.location.href = "tel:+1555123CUTS";
+    window.location.href = "tel:+13132542281";
   };
 
   const handleMapClick = () => {
-    // In a real implementation, this would open Google Maps with the location
-    window.open("https://maps.google.com/?q=123+Premium+Street,+Downtown+District,+City+12345", "_blank");
+    window.open("https://www.google.com/maps/place/House+of+Fades+Barbershop/@42.2808119,-83.2726601,17z/data=!3m1!4b1!4m6!3m5!1s0x883b4a18c5a5ce2b:0x511eed884c29a4e0!8m2!3d42.280808!4d-83.2700852!16s%2Fg%2F11lsw640m2?entry=ttu&g_ep=EgoyMDI1MDczMC4wIKXMDSoASAFQAw%3D%3D", "_blank");
   };
 
   return (
@@ -54,7 +53,7 @@ export default function ContactSection() {
                   <MapPin className="text-2xl text-white mr-4" />
                   <div>
                     <div className="font-semibold">Address</div>
-                    <div className="text-gray-300">123 Premium Street, Downtown District, City 12345</div>
+                    <div className="text-gray-300">4005 S Telegraph Rd, Dearborn Heights, MI 48125</div>
                   </div>
                 </motion.div>
 
@@ -71,7 +70,7 @@ export default function ContactSection() {
                   </motion.div>
                   <div>
                     <div className="font-semibold">Phone</div>
-                    <div className="text-gray-300">(555) 123-CUTS</div>
+                    <div className="text-gray-300">(313) 254-2281</div>
                   </div>
                 </motion.div>
 
@@ -83,7 +82,7 @@ export default function ContactSection() {
                   <Mail className="text-2xl text-white mr-4" />
                   <div>
                     <div className="font-semibold">Email</div>
-                    <div className="text-gray-300">info@elitecuts.com</div>
+                    <div className="text-gray-300">info@houseoffades.com</div>
                   </div>
                 </motion.div>
               </div>
@@ -97,16 +96,20 @@ export default function ContactSection() {
               <h3 className="text-2xl font-bold mb-6">Hours of Operation</h3>
               <div className="space-y-3">
                 <div className="flex justify-between">
-                  <span>Monday - Friday</span>
-                  <span className="text-gray-300">9:00 AM - 8:00 PM</span>
+                  <span>Monday</span>
+                  <span className="text-red-400">Closed</span>
                 </div>
                 <div className="flex justify-between">
-                  <span>Saturday</span>
-                  <span className="text-gray-300">9:00 AM - 6:00 PM</span>
+                  <span>Tuesday - Thursday</span>
+                  <span className="text-gray-300">10:00 AM - 7:00 PM</span>
+                </div>
+                <div className="flex justify-between">
+                  <span>Friday - Saturday</span>
+                  <span className="text-gray-300">9:00 AM - 7:00 PM</span>
                 </div>
                 <div className="flex justify-between">
                   <span>Sunday</span>
-                  <span className="text-gray-300">Closed</span>
+                  <span className="text-gray-300">10:00 AM - 2:00 PM</span>
                 </div>
               </div>
 

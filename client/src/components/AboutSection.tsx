@@ -45,8 +45,8 @@ export default function AboutSection() {
               className="text-5xl font-bold mb-6"
               variants={itemVariants}
             >
-              <span className="bg-gradient-to-r from-white to-gray-300 bg-clip-text text-transparent">
-                About Elite Cuts
+              <span className="animate-text-shimmer">
+                About House of Fades
               </span>
             </motion.h2>
 
@@ -54,7 +54,7 @@ export default function AboutSection() {
               className="text-lg text-gray-300 mb-6"
               variants={itemVariants}
             >
-              For over 15 years, Elite Cuts has been the premier destination for discerning gentlemen who demand excellence in grooming. Our master barbers combine time-honored techniques with contemporary style.
+              For over 15 years, House of Fades has been the premier destination for discerning gentlemen who demand excellence in grooming. Our master barbers combine time-honored techniques with contemporary style.
             </motion.p>
 
             <motion.p
@@ -107,16 +107,24 @@ export default function AboutSection() {
             animate={isVisible ? "visible" : "hidden"}
           >
             <motion.div
-              className="relative hover-lift"
-              whileHover={{ y: -10, scale: 1.02 }}
+              className="relative premium-hover-lift animate-liquid-morph"
+              whileHover={{ 
+                y: -15, 
+                scale: 1.03, 
+                rotateY: 5,
+                rotateX: 2
+              }}
               transition={{ type: "spring", stiffness: 300, damping: 10 }}
             >
               <motion.img
                 src="https://images.unsplash.com/photo-1503951914875-452162b0f3f1?ixlib=rb-4.0.3&auto=format&fit=crop&w=800&h=600"
                 alt="Professional barbershop interior"
-                className="rounded-2xl shadow-2xl w-full animate-glow"
-                whileHover={{ scale: 1.05 }}
-                transition={{ duration: 0.3 }}
+                className="rounded-2xl shadow-2xl w-full animate-ultra-glow"
+                whileHover={{ 
+                  scale: 1.08,
+                  filter: ["brightness(1)", "brightness(1.2)", "brightness(1)"]
+                }}
+                transition={{ duration: 0.6, ease: [0.175, 0.885, 0.32, 1.275] }}
               />
               <div className="absolute inset-0 bg-gradient-to-t from-black/50 to-transparent rounded-2xl"></div>
               <motion.div

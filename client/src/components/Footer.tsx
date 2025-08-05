@@ -33,7 +33,7 @@ export default function Footer() {
             animate={isVisible ? { opacity: 1, y: 0 } : { opacity: 0, y: 30 }}
             transition={{ duration: 0.8, delay: 0.1 }}
           >
-            <h3 className="text-2xl font-bold mb-4">Elite Cuts</h3>
+            <h3 className="text-2xl font-bold mb-4 animate-text-shimmer">House of Fades</h3>
             <p className="text-gray-400">Premium barbershop experience for the modern gentleman.</p>
           </motion.div>
 
@@ -112,7 +112,7 @@ export default function Footer() {
           animate={isVisible ? { opacity: 1 } : { opacity: 0 }}
           transition={{ duration: 0.8, delay: 0.6 }}
         >
-          <p>&copy; 2024 Elite Cuts Barbershop. All rights reserved. | Crafted with excellence.</p>
+          <p>&copy; 2024 House of Fades Barbershop. All rights reserved. | Crafted with excellence.</p>
         </motion.div>
       </div>
     </motion.footer>

@@ -71,22 +71,31 @@ export default function WorkSection() {
           {workImages.map((image, index) => (
             <motion.div
               key={index}
-              className="hover-lift"
+              className="premium-hover-lift animate-liquid-morph"
               variants={imageVariants}
               whileHover={{ 
-                y: -10, 
-                scale: 1.02,
-                boxShadow: "0 20px 40px rgba(0, 0, 0, 0.3)"
+                y: -15, 
+                scale: 1.05,
+                rotateY: 5,
+                rotateX: 3,
+                boxShadow: "0 30px 60px rgba(255, 255, 255, 0.15)"
               }}
-              transition={{ type: "spring", stiffness: 300, damping: 10 }}
+              transition={{ type: "spring", stiffness: 300, damping: 15 }}
             >
               <motion.img
                 src={image.src}
                 alt={image.alt}
-                className="rounded-2xl shadow-2xl w-full h-80 object-cover"
-                whileHover={{ scale: 1.05, filter: "grayscale(0%)" }}
-                transition={{ duration: 0.3 }}
-                initial={{ filter: "grayscale(50%)" }}
+                className="rounded-2xl shadow-2xl w-full h-80 object-cover animate-ultra-glow"
+                whileHover={{ 
+                  scale: 1.08, 
+                  filter: ["grayscale(50%)", "grayscale(0%)", "brightness(1.1)"],
+                  rotateZ: [0, 2, -1, 0]
+                }}
+                transition={{ duration: 0.6, ease: [0.175, 0.885, 0.32, 1.275] }}
+                initial={{ filter: "grayscale(70%) brightness(0.8)" }}
+                animate={{ 
+                  filter: "grayscale(50%) brightness(0.9)"
+                }}
               />
             </motion.div>
           ))}

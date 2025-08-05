@@ -1,6 +1,18 @@
 # Overview
 
-This is a modern barbershop website built as a single-page application featuring ultra-modern animations and premium design. The application is designed to create an impressive, jaw-dropping user experience with smooth animations, parallax effects, and interactive elements. The website showcases barbershop services with sections for About, Services, Portfolio (Our Work), Customer Reviews, and Contact/Location information.
+This is an ultra-modern, heavily animated barbershop website for "House of Fades Barbershop" built as a single-page application featuring premium design and jaw-dropping animations. The application creates an immersive, luxury experience with advanced CSS animations, Framer Motion effects, parallax scrolling, and interactive 3D elements. The website showcases barbershop services with sections for About, Services, Portfolio (Our Work), Customer Reviews, and Contact/Location information.
+
+## Business Information
+- **Name**: House of Fades Barbershop
+- **Address**: 4005 S Telegraph Rd, Dearborn Heights, MI 48125, United States
+- **Phone**: (313) 254-2281
+- **Email**: info@houseoffades.com
+- **Hours**: 
+  - Monday: Closed
+  - Tuesday-Thursday: 10 AM - 7 PM
+  - Friday-Saturday: 9 AM - 7 PM
+  - Sunday: 10 AM - 2 PM
+- **Google Maps**: Integrated with real location link
 
 # User Preferences
 
@@ -23,11 +35,20 @@ Preferred communication style: Simple, everyday language.
 - **Session Management**: Express sessions with PostgreSQL session store (connect-pg-simple)
 - **Development**: Hot reload and development middleware with Vite integration
 
-## Animation & Interaction Design
-- **Scroll Animations**: Custom hooks for scroll-triggered reveals and parallax effects
-- **Performance**: Intersection Observer API for efficient scroll detection
-- **Mobile Responsive**: Adaptive animations that work across device sizes
-- **Interactive Elements**: Hover effects, zoom animations, and smooth transitions
+## Ultra-Premium Animation & Interaction Design
+- **Advanced CSS Animations**: Custom keyframes with 3D transforms, morphing effects, and holographic elements
+- **Framer Motion**: Complex orchestrated animations with spring physics and elastic timing
+- **Scroll Animations**: Custom hooks for scroll-triggered reveals with staggered timing and parallax effects
+- **3D Interactive Elements**: Rotational hover effects, depth-based scaling, and perspective transforms
+- **Luxury Visual Effects**: 
+  - Text shimmer animations with gradient transitions
+  - Liquid morphing borders with dynamic border-radius changes
+  - Ultra-glow effects with multiple shadow layers
+  - Ripple effects with complex easing curves
+  - Elastic slide animations with skew transforms
+- **Performance**: Intersection Observer API for efficient scroll detection and GPU-accelerated transforms
+- **Mobile Responsive**: Adaptive animations that scale appropriately across device sizes
+- **Interactive Micro-animations**: Advanced hover states, rotation effects, and floating elements
 
 ## Data Storage
 - **Database**: PostgreSQL with Drizzle ORM
