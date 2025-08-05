@@ -98,7 +98,7 @@ export default function WorkSection() {
                 className="rounded-2xl shadow-2xl w-full h-80 object-cover animate-ultra-glow"
                 whileHover={{ 
                   scale: 1.12, 
-                  filter: "grayscale(0%) brightness(1.2)",
+                  filter: "brightness(1.2)",
                   rotateZ: 5,
                   borderRadius: "20px"
                 }}
@@ -108,11 +108,11 @@ export default function WorkSection() {
                   times: [0, 0.25, 0.5, 0.75, 1]
                 }}
                 initial={{ 
-                  filter: "grayscale(70%) brightness(0.8)",
+                  filter: "brightness(0.9)",
                   scale: 0.95
                 }}
                 animate={{ 
-                  filter: "grayscale(50%) brightness(0.9)",
+                  filter: "brightness(1)",
                   scale: 1
                 }}
               />

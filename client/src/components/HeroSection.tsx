@@ -2,6 +2,7 @@ import { useState, useEffect } from "react";
 import { motion } from "framer-motion";
 import { Phone, Clock, ChevronDown } from "lucide-react";
 import { useParallax } from "@/hooks/use-parallax";
+import heroBackground from "@assets/hero-background.jpeg";
 
 export default function HeroSection() {
   const [currentTime, setCurrentTime] = useState("");
@@ -47,9 +48,10 @@ export default function HeroSection() {
         style={{ y: parallaxY }}
       >
         <img
-          src="https://images.unsplash.com/photo-1585747860715-2ba37e788b70?ixlib=rb-4.0.3&auto=format&fit=crop&w=1920&h=1080"
-          alt="Modern barbershop interior"
-          className="w-full h-full object-cover opacity-20"
+          src={heroBackground}
+          alt="House of Fades Barbershop Interior"
+          className="w-full h-full object-cover opacity-30"
+          style={{ filter: 'brightness(0.4) contrast(1.1)' }}
         />
       </motion.div>
 
